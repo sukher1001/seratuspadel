@@ -1,0 +1,17 @@
+# Laravel
+/vendor
+/node_modules
+/public/build
+/public/storage
+.env
+.env.backup
+.env.production
+.phpunit.cache
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+storage/*.key
+.idea
+.vscode
+docker-compose.yml
+.dockerignore
