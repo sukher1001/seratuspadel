@@ -2,6 +2,12 @@
   "version": 2,
   "outputDirectory": "public",
   "framework": null,
+  "builds": [
+    {
+      "src": "public/index.php",
+      "use": "@vercel/php"
+    }
+  ],
   "routes": [
     {
       "src": "/build/assets/(.*)",
@@ -9,7 +15,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "public/index.php"
+      "dest": "/public/index.php"
     }
   ]
 }
